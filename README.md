@@ -22,7 +22,7 @@ cal.addWorkingDays('2026-02-13', 2);           // 2026-02-24
 cal.listHolidays(2027); cal.nextHoliday('2026-12-14');
 ```
 
-Or bundle the data yourself: `createCalendar(data)` with your copy of `holidays.json`.
+(Browser/Deno import the URL directly; Node: download `china-workday.js` + `data/holidays.json`.) Or bundle the data yourself: `createCalendar(data)` with your copy of `holidays.json`.
 
 ## Static JSON
 
