@@ -1,0 +1,1902 @@
+{
+ "country": "CN",
+ "year": 2027,
+ "timezone": "Asia/Shanghai",
+ "source": "State Council General Office notices: 2025 国办发明电〔2024〕12号; 2026 国办发明电〔2025〕7号; 2027 国办发明电〔2026〕10号",
+ "workingDays": 248,
+ "days": {
+  "2027-01-01": {
+   "weekday": "Friday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "New Year's Day",
+   "holidayNameZh": "元旦"
+  },
+  "2027-01-02": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "New Year's Day",
+   "holidayNameZh": "元旦"
+  },
+  "2027-01-03": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "New Year's Day",
+   "holidayNameZh": "元旦"
+  },
+  "2027-01-04": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-05": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-06": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-07": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-08": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-09": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-01-10": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-01-11": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-12": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-13": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-14": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-15": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-16": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-01-17": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-01-18": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-19": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-20": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-21": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-22": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-23": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-01-24": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-01-25": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-26": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-27": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-28": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-29": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-01-30": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-01-31": {
+   "weekday": "Sunday",
+   "isWorkingDay": true,
+   "dayType": "makeup_workday",
+   "makeupForHolidayEn": "Spring Festival (Chinese New Year)",
+   "makeupForHolidayZh": "春节"
+  },
+  "2027-02-01": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-02": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-03": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-04": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-05": {
+   "weekday": "Friday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-06": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-07": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-08": {
+   "weekday": "Monday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-09": {
+   "weekday": "Tuesday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-10": {
+   "weekday": "Wednesday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-11": {
+   "weekday": "Thursday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-12": {
+   "weekday": "Friday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-13": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Spring Festival (Chinese New Year)",
+   "holidayNameZh": "春节"
+  },
+  "2027-02-14": {
+   "weekday": "Sunday",
+   "isWorkingDay": true,
+   "dayType": "makeup_workday",
+   "makeupForHolidayEn": "Spring Festival (Chinese New Year)",
+   "makeupForHolidayZh": "春节"
+  },
+  "2027-02-15": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-16": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-17": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-18": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-19": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-20": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-02-21": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-02-22": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-23": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-24": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-25": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-26": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-02-27": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-02-28": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-01": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-02": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-03": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-04": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-05": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-06": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-07": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-08": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-09": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-10": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-11": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-12": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-13": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-14": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-15": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-16": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-17": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-18": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-19": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-20": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-21": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-22": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-23": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-24": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-25": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-26": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-27": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-28": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-03-29": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-30": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-03-31": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-01": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-02": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-03": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Qingming Festival (Tomb-Sweeping Day)",
+   "holidayNameZh": "清明节"
+  },
+  "2027-04-04": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Qingming Festival (Tomb-Sweeping Day)",
+   "holidayNameZh": "清明节"
+  },
+  "2027-04-05": {
+   "weekday": "Monday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Qingming Festival (Tomb-Sweeping Day)",
+   "holidayNameZh": "清明节"
+  },
+  "2027-04-06": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-07": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-08": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-09": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-10": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-04-11": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-04-12": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-13": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-14": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-15": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-16": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-17": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-04-18": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-04-19": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-20": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-21": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-22": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-23": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-24": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-04-25": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-04-26": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-27": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-28": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-29": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-04-30": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-01": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Labour Day",
+   "holidayNameZh": "劳动节"
+  },
+  "2027-05-02": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Labour Day",
+   "holidayNameZh": "劳动节"
+  },
+  "2027-05-03": {
+   "weekday": "Monday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Labour Day",
+   "holidayNameZh": "劳动节"
+  },
+  "2027-05-04": {
+   "weekday": "Tuesday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Labour Day",
+   "holidayNameZh": "劳动节"
+  },
+  "2027-05-05": {
+   "weekday": "Wednesday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Labour Day",
+   "holidayNameZh": "劳动节"
+  },
+  "2027-05-06": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-07": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-08": {
+   "weekday": "Saturday",
+   "isWorkingDay": true,
+   "dayType": "makeup_workday",
+   "makeupForHolidayEn": "Labour Day",
+   "makeupForHolidayZh": "劳动节"
+  },
+  "2027-05-09": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-05-10": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-11": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-12": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-13": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-14": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-15": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-05-16": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-05-17": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-18": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-19": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-20": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-21": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-22": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-05-23": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-05-24": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-25": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-26": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-27": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-28": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-05-29": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-05-30": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-05-31": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-01": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-02": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-03": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-04": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-05": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-06-06": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-06-07": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-08": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-09": {
+   "weekday": "Wednesday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Dragon Boat Festival",
+   "holidayNameZh": "端午节"
+  },
+  "2027-06-10": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-11": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-12": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-06-13": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-06-14": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-15": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-16": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-17": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-18": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-19": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-06-20": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-06-21": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-22": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-23": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-24": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-25": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-26": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-06-27": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-06-28": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-29": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-06-30": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-01": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-02": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-03": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-07-04": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-07-05": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-06": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-07": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-08": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-09": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-10": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-07-11": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-07-12": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-13": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-14": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-15": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-16": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-17": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-07-18": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-07-19": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-20": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-21": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-22": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-23": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-24": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-07-25": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-07-26": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-27": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-28": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-29": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-30": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-07-31": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-01": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-02": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-03": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-04": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-05": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-06": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-07": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-08": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-09": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-10": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-11": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-12": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-13": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-14": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-15": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-16": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-17": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-18": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-19": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-20": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-21": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-22": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-23": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-24": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-25": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-26": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-27": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-28": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-29": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-08-30": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-08-31": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-01": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-02": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-03": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-04": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-09-05": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-09-06": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-07": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-08": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-09": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-10": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-11": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-09-12": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-09-13": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-14": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-15": {
+   "weekday": "Wednesday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "Mid-Autumn Festival",
+   "holidayNameZh": "中秋节"
+  },
+  "2027-09-16": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-17": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-18": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-09-19": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-09-20": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-21": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-22": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-23": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-24": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-25": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-09-26": {
+   "weekday": "Sunday",
+   "isWorkingDay": true,
+   "dayType": "makeup_workday",
+   "makeupForHolidayEn": "National Day (Golden Week)",
+   "makeupForHolidayZh": "国庆节"
+  },
+  "2027-09-27": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-28": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-29": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-09-30": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-01": {
+   "weekday": "Friday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "National Day (Golden Week)",
+   "holidayNameZh": "国庆节"
+  },
+  "2027-10-02": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "National Day (Golden Week)",
+   "holidayNameZh": "国庆节"
+  },
+  "2027-10-03": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "National Day (Golden Week)",
+   "holidayNameZh": "国庆节"
+  },
+  "2027-10-04": {
+   "weekday": "Monday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "National Day (Golden Week)",
+   "holidayNameZh": "国庆节"
+  },
+  "2027-10-05": {
+   "weekday": "Tuesday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "National Day (Golden Week)",
+   "holidayNameZh": "国庆节"
+  },
+  "2027-10-06": {
+   "weekday": "Wednesday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "National Day (Golden Week)",
+   "holidayNameZh": "国庆节"
+  },
+  "2027-10-07": {
+   "weekday": "Thursday",
+   "isWorkingDay": false,
+   "dayType": "public_holiday",
+   "holidayNameEn": "National Day (Golden Week)",
+   "holidayNameZh": "国庆节"
+  },
+  "2027-10-08": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-09": {
+   "weekday": "Saturday",
+   "isWorkingDay": true,
+   "dayType": "makeup_workday",
+   "makeupForHolidayEn": "National Day (Golden Week)",
+   "makeupForHolidayZh": "国庆节"
+  },
+  "2027-10-10": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-10-11": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-12": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-13": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-14": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-15": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-16": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-10-17": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-10-18": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-19": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-20": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-21": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-22": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-23": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-10-24": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-10-25": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-26": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-27": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-28": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-29": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-10-30": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-10-31": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-01": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-02": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-03": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-04": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-05": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-06": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-07": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-08": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-09": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-10": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-11": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-12": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-13": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-14": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-15": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-16": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-17": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-18": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-19": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-20": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-21": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-22": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-23": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-24": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-25": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-26": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-27": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-28": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-11-29": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-11-30": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-01": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-02": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-03": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-04": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-12-05": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-12-06": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-07": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-08": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-09": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-10": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-11": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-12-12": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-12-13": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-14": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-15": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-16": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-17": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-18": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-12-19": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-12-20": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-21": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-22": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-23": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-24": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-25": {
+   "weekday": "Saturday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-12-26": {
+   "weekday": "Sunday",
+   "isWorkingDay": false,
+   "dayType": "weekend"
+  },
+  "2027-12-27": {
+   "weekday": "Monday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-28": {
+   "weekday": "Tuesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-29": {
+   "weekday": "Wednesday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-30": {
+   "weekday": "Thursday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  },
+  "2027-12-31": {
+   "weekday": "Friday",
+   "isWorkingDay": true,
+   "dayType": "working_day"
+  }
+ }
+}

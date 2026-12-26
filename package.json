@@ -1,0 +1,1 @@
+{"description":"China mainland working-day API incl. 调休 makeup workdays (official State Council schedules 2025-2027)","name":"china-workday-api","private":true,"scripts":{"deploy":"npx wrangler deploy","serve":"node scripts/serve.mjs","test":"node test/run-tests.mjs"},"type":"module","version":"0.1.0"}

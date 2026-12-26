@@ -1,0 +1,64 @@
+{
+  "country": "CN",
+  "year": 2025,
+  "status": "ok",
+  "holidays": [
+    {
+      "holidayNameEn": "New Year's Day",
+      "holidayNameZh": "元旦",
+      "startDate": "2025-01-01",
+      "endDate": "2025-01-01",
+      "restDays": 1,
+      "makeupWorkdays": []
+    },
+    {
+      "holidayNameEn": "Spring Festival (Chinese New Year)",
+      "holidayNameZh": "春节",
+      "startDate": "2025-01-28",
+      "endDate": "2025-02-04",
+      "restDays": 8,
+      "makeupWorkdays": [
+        "2025-01-26",
+        "2025-02-08"
+      ]
+    },
+    {
+      "holidayNameEn": "Qingming Festival (Tomb-Sweeping Day)",
+      "holidayNameZh": "清明节",
+      "startDate": "2025-04-04",
+      "endDate": "2025-04-06",
+      "restDays": 3,
+      "makeupWorkdays": []
+    },
+    {
+      "holidayNameEn": "Labour Day",
+      "holidayNameZh": "劳动节",
+      "startDate": "2025-05-01",
+      "endDate": "2025-05-05",
+      "restDays": 5,
+      "makeupWorkdays": [
+        "2025-04-27"
+      ]
+    },
+    {
+      "holidayNameEn": "Dragon Boat Festival",
+      "holidayNameZh": "端午节",
+      "startDate": "2025-05-31",
+      "endDate": "2025-06-02",
+      "restDays": 3,
+      "makeupWorkdays": []
+    },
+    {
+      "holidayNameEn": "National Day & Mid-Autumn Festival (Golden Week)",
+      "holidayNameZh": "国庆节、中秋节",
+      "startDate": "2025-10-01",
+      "endDate": "2025-10-08",
+      "restDays": 8,
+      "makeupWorkdays": [
+        "2025-09-28",
+        "2025-10-11"
+      ]
+    }
+  ],
+  "source": "State Council General Office notices: 2025 国办发明电〔2024〕12号; 2026 国办发明电〔2025〕7号; 2027 国办发明电〔2026〕10号"
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>China Workday API — 调休-aware working days for HR, payroll, SLA & logistics</title>
+<meta name="description" content="The China working-day API that gets 调休 (makeup workdays) right. Static JSON + JS SDK from official State Council schedules. Free on GitHub Pages, Pro $9/month for hosted API + change alerts.">
+<style>
+:root{--bg:#0b1020;--card:#141b33;--ink:#eef1ff;--mut:#9aa6cc;--acc:#ffb020;--ok:#2ee6a8;--bad:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:920px;margin:0 auto;padding:24px 18px 64px}
+header{padding:48px 0 8px}.badge{display:inline-block;background:#1d2749;color:var(--acc);border:1px solid #33406e;border-radius:999px;padding:4px 12px;font-size:13px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.12;margin:16px 0 12px}h1 .hl{color:var(--acc)}
+.sub{color:var(--mut);font-size:18px;max-width:680px}
+.card{background:var(--card);border:1px solid #232e52;border-radius:16px;padding:20px;margin:22px 0}
+label{font-size:14px;color:var(--mut);display:block;margin-bottom:6px}
+input[type=date]{background:#0b1020;color:var(--ink);border:1px solid #33406e;border-radius:10px;padding:12px;font-size:16px;width:100%;max-width:260px}
+button{background:var(--acc);color:#1a1200;border:0;border-radius:10px;padding:13px 22px;font-size:16px;font-weight:700;cursor:pointer;min-height:48px}
+button:active{transform:scale(.98)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+pre{background:#070b18;border:1px solid #232e52;border-radius:12px;padding:16px;overflow:auto;font-size:14px;min-height:54px;white-space:pre-wrap;word-break:break-word}
+.verdict{font-size:20px;font-weight:700;margin:12px 0 4px}.yes{color:var(--ok)}.no{color:var(--bad)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.price{font-size:38px;font-weight:800}.mut{color:var(--mut)}code{background:#0b1020;padding:2px 7px;border-radius:6px;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:9px 6px;border-bottom:1px solid #232e52;text-align:left;vertical-align:top}
+a{color:var(--acc)}footer{color:var(--mut);font-size:14px;margin-top:36px}
+@media(max-width:560px){button{width:100%}input[type=date]{max-width:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="badge">Official State Council schedules · 2025–2027 · incl. 调休 makeup workdays</span>
+  <h1>China working days,<br><span class="hl">including the Saturdays<br>that are actually workdays.</span></h1>
+  <p class="sub">Generic holiday APIs tell you Saturday is a day off. In mainland China, 调休 swaps weekends into workdays around Spring Festival and Golden Week — and payroll, SLA clocks and shipping cut-offs break when you get it wrong. This API gets it right.</p>
+</header>
+
+<section class="card" aria-label="Live demo">
+  <h2>Try it live</h2>
+  <div class="row">
+    <div><label for="d">Pick a date (try 2026-02-14, a Saturday)</label><input type="date" id="d" value="2026-02-14"></div>
+    <button id="go" type="button">Check workday</button>
+  </div>
+  <div class="verdict" id="verdict" aria-live="polite"></div>
+  <pre id="out">cal.checkDate('2026-02-14')</pre>
+</section>
+
+<section class="card">
+  <h2>Use it — static JSON + JS SDK (free, no key)</h2>
+  <pre>import { loadCalendar } from 'https://hiblueskysky-gif.github.io/china-workday-api/china-workday.js';
+const cal = await loadCalendar();
+cal.checkDate('2026-02-14');        // Saturday, but 调休 makeup workday → isWorkingDay: true
+cal.nextWorkday('2026-02-14');      // 2026-02-24 (skips Spring Festival)
+cal.countWorkingDays('2026-09-25','2026-10-10');
+cal.addWorkingDays('2026-02-13', 2);</pre>
+  <table>
+    <tr><th>Static file</th><th>What it answers</th></tr>
+    <tr><td><a href="data/holidays.json"><code>data/holidays.json</code></a></td><td>All holiday periods + makeup workdays, 2025–2027</td></tr>
+    <tr><td><a href="data/calendar-2026.json"><code>data/calendar-2026.json</code></a></td><td>Every day of 2026 classified (also 2025 / 2027)</td></tr>
+    <tr><td><a href="data/holidays-2026.json"><code>data/holidays-2026.json</code></a></td><td>2026 periods with rest days + makeup dates</td></tr>
+    <tr><td><a href="china-workday.js"><code>china-workday.js</code></a></td><td>ESM SDK: checkDate / nextWorkday / count / add / nextHoliday</td></tr>
+  </table>
+  <p class="mut">Built for cross-border HR &amp; payroll, support SLA timers, and logistics cut-offs. Data transcribed from official 国务院办公厅 notices; new schedules added each autumn when announced. Source: <a href="https://github.com/hiblueskysky-gif/china-workday-api">GitHub repo</a>.</p>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="grid">
+    <div class="card"><h3>Free</h3><div class="price">$0</div><p class="mut">Static JSON + JS SDK<br>Unlimited, no key<br>Community support</p></div>
+    <div class="card"><h3>Pro</h3><div class="price">$9<span class="mut" style="font-size:16px">/month</span></div><p class="mut">10,000 requests/month<br>Schedule-change webhooks when a new official notice drops<br>Priority support</p></div>
+  </div>
+  <p class="mut">Hosted Pro API (keys, quotas, schedule-change webhooks) opening soon — star the repo to follow. The static edition above is free forever.</p>
+</section>
+
+<footer>China Workday API · Data source: State Council General Office holiday notices （国办发明电） · Not affiliated with the Chinese government. Always confirm critical payroll runs against the official notice.</footer>
+</div>
+<script type="module">
+import { loadCalendar } from './china-workday.js';
+const out=document.getElementById('out'),verdict=document.getElementById('verdict'),d=document.getElementById('d');
+let cal=null;
+async function check(){
+  const date=d.value; if(!date){verdict.textContent='Pick a date first.';return;}
+  verdict.textContent='Checking…';
+  try{
+    cal ??= await loadCalendar();
+    const j=cal.checkDate(date);
+    out.textContent="cal.checkDate('"+date+"')\n"+JSON.stringify(j,null,2);
+    if(j.status!=='ok'){verdict.innerHTML='<span class="no">'+(j.error||'Error')+'</span>';return;}
+    verdict.innerHTML=j.isWorkingDay
+      ? '<span class="yes">✓ Working day</span> — '+j.date+' ('+j.weekday+')'+(j.isMakeupWorkday?' · 调休 makeup workday for '+j.makeupForHolidayEn:'')
+      : '<span class="no">✗ Not a working day</span> — '+j.date+' ('+j.weekday+')'+(j.holidayNameEn?' · '+j.holidayNameEn:' · weekend');
+  }catch(e){verdict.innerHTML='<span class="no">Could not load data/holidays.json — serve over http(s), not file://.</span>';}
+}
+document.getElementById('go').addEventListener('click',check);
+check();
+</script>
+</body>
+</html>

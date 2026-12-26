@@ -1,0 +1,72 @@
+{
+  "country": "CN",
+  "year": 2027,
+  "status": "ok",
+  "holidays": [
+    {
+      "holidayNameEn": "New Year's Day",
+      "holidayNameZh": "元旦",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "restDays": 3,
+      "makeupWorkdays": []
+    },
+    {
+      "holidayNameEn": "Spring Festival (Chinese New Year)",
+      "holidayNameZh": "春节",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-13",
+      "restDays": 9,
+      "makeupWorkdays": [
+        "2027-01-31",
+        "2027-02-14"
+      ]
+    },
+    {
+      "holidayNameEn": "Qingming Festival (Tomb-Sweeping Day)",
+      "holidayNameZh": "清明节",
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-05",
+      "restDays": 3,
+      "makeupWorkdays": []
+    },
+    {
+      "holidayNameEn": "Labour Day",
+      "holidayNameZh": "劳动节",
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-05",
+      "restDays": 5,
+      "makeupWorkdays": [
+        "2027-05-08"
+      ]
+    },
+    {
+      "holidayNameEn": "Dragon Boat Festival",
+      "holidayNameZh": "端午节",
+      "startDate": "2027-06-09",
+      "endDate": "2027-06-09",
+      "restDays": 1,
+      "makeupWorkdays": []
+    },
+    {
+      "holidayNameEn": "Mid-Autumn Festival",
+      "holidayNameZh": "中秋节",
+      "startDate": "2027-09-15",
+      "endDate": "2027-09-15",
+      "restDays": 1,
+      "makeupWorkdays": []
+    },
+    {
+      "holidayNameEn": "National Day (Golden Week)",
+      "holidayNameZh": "国庆节",
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-07",
+      "restDays": 7,
+      "makeupWorkdays": [
+        "2027-09-26",
+        "2027-10-09"
+      ]
+    }
+  ],
+  "source": "State Council General Office notices: 2025 国办发明电〔2024〕12号; 2026 国办发明电〔2025〕7号; 2027 国办发明电〔2026〕10号"
+}
